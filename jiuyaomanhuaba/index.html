@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九妖漫画_九妖漫画在线看_九妖漫画官网入口</title>
+<meta name="description" content="九妖漫画官方网站，汇集奇幻热血古风科幻等高清漫画作品，提供九妖漫画官网入口、在线看章节与每日更新，支持分类筛选与阅读体验优化。">
+<meta name="keywords" content="九妖漫画,九妖漫画在线看,九妖漫画官网入口,漫画">
+<meta name="theme-color" content="#1d3f6e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d3f6e'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23ffb347' font-family='Arial'%3E9%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1d3f6e;
+  --brand-2:#2f6fb0;
+  --brand-deep:#12294a;
+  --accent:#f0a02f;
+  --accent-deep:#c97a12;
+  --neutral-0:#ffffff;
+  --neutral-1:#f4f7fb;
+  --neutral-2:#e6edf6;
+  --neutral-3:#c3d0e0;
+  --text:#1b2533;
+  --text-soft:#516176;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,41,74,.10);
+  --shadow-sm:0 4px 14px rgba(18,41,74,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--neutral-1);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+
+/* 顶部进度条 */
+#readbar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--brand-2));z-index:60;transition:width .1s linear;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(29,63,110,.96);
+  backdrop-filter:blur(8px);
+  box-shadow:0 2px 18px rgba(0,0,0,.16);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.25rem;letter-spacing:.5px;}
+.logo-badge{
+  width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent),#ffcd6b);color:var(--brand-deep);
+  font-size:1.15rem;font-weight:900;box-shadow:0 4px 12px rgba(240,160,47,.45);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:#b9cdea;letter-spacing:2px;}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:5px;background:transparent;border:1px solid rgba(255,255,255,.35);
+  padding:.55rem .6rem;border-radius:10px;
+}
+.nav-toggle span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.site-nav{display:none;width:100%;}
+.site-nav.open{display:block;}
+.site-nav ul{display:flex;flex-direction:column;gap:.15rem;padding:.6rem 0 .3rem;}
+.site-nav a{
+  display:block;color:#e8f0fb;padding:.6rem .8rem;border-radius:10px;font-size:.95rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;}
+.site-nav a.active{background:var(--accent);color:var(--brand-deep);font-weight:700;}
+.search-box{display:flex;gap:.4rem;padding:.5rem 0 .8rem;}
+.search-box input{
+  flex:1;min-width:0;border:none;border-radius:10px;padding:.6rem .8rem;font-size:.92rem;
+  background:#fff;color:var(--text);
+}
+.search-box button{
+  border:none;border-radius:10px;padding:.6rem 1rem;background:var(--accent);color:var(--brand-deep);
+  font-weight:700;font-size:.9rem;transition:transform .15s,background .2s;
+}
+.search-box button:hover{transform:translateY(-2px);background:#ffb954;}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 500px at 88% -10%,rgba(240,160,47,.35),transparent 60%),
+    linear-gradient(150deg,#16335a 0%,#1d3f6e 45%,#2f6fb0 100%);
+  padding:3.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1fr;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.7rem);letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffc869;}
+.hero .lead{color:#d6e3f5;font-size:1rem;margin:.9rem 0 1.4rem;max-width:34em;}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.2rem;}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);
+  border-radius:12px;padding:.85rem .9rem;backdrop-filter:blur(4px);
+}
+.stat b{display:block;font-size:1.35rem;color:#ffc869;}
+.stat span{font-size:.8rem;color:#cddcf0;}
+.hero-cover{
+  border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);
+  border:3px solid rgba(255,255,255,.22);transform:rotate(-1.2deg);
+}
+.hero-cover figcaption{
+  font-size:.78rem;color:#e3ecf8;background:rgba(18,41,74,.85);padding:.55rem .8rem;text-align:center;
+}
+
+/* 通用 section */
+section{padding:3rem 0;}
+.sec-head{max-width:44em;margin-bottom:1.8rem;}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.75rem;letter-spacing:2px;font-weight:700;color:var(--brand-2);
+  background:var(--neutral-2);border-radius:999px;padding:.25rem .8rem;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand-deep);}
+.sec-head p{color:var(--text-soft);margin:.7rem 0 0;}
+
+/* 特色介绍 */
+.feature-grid{display:grid;gap:1rem;grid-template-columns:1fr;}
+.card{
+  background:var(--neutral-0);border-radius:var(--radius);padding:1.3rem;
+  border:1px solid var(--neutral-2);box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+.card h3{color:var(--brand-deep);font-size:1.05rem;margin-bottom:.5rem;}
+.card p{color:var(--text-soft);font-size:.93rem;margin:0;}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,var(--neutral-2),#dbe7f7);margin-bottom:.8rem;
+}
+
+/* 漫画列表 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.tag-btn{
+  border:1px solid var(--neutral-3);background:var(--neutral-0);color:var(--text-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.comic-grid{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+.comic{
+  background:var(--neutral-0);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--neutral-2);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.comic:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.comic .thumb{position:relative;overflow:hidden;background:var(--neutral-2);}
+.comic .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.comic:hover .thumb img{transform:scale(1.06);}
+.comic .badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(18,41,74,.85);color:#ffc869;
+  font-size:.72rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+}
+.comic .body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.comic h3{font-size:1.02rem;color:var(--brand-deep);}
+.comic p{font-size:.88rem;color:var(--text-soft);margin:0;flex:1;}
+.comic .meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#8a99ac;}
+.comic .actions{display:flex;gap:.5rem;padding:0 1.05rem 1.05rem;}
+.act{
+  flex:1;border:1px solid var(--neutral-2);background:var(--neutral-1);border-radius:10px;
+  padding:.45rem .5rem;font-size:.82rem;color:var(--text-soft);transition:.2s;text-align:center;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#fff;}
+.act.liked{background:#fff2e0;border-color:var(--accent);color:var(--accent-deep);font-weight:700;}
+.act.saved{background:#e8f1ff;border-color:var(--brand-2);color:var(--brand);font-weight:700;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;border:1px dashed var(--neutral-3);
+  border-radius:var(--radius);color:var(--text-soft);background:#fff;display:none;
+}
+.empty-tip.show{display:block;}
+
+/* 更新动态 */
+.news-list{display:grid;gap:.9rem;}
+.news-item{
+  background:#fff;border:1px solid var(--neutral-2);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.1rem;box-shadow:var(--shadow-sm);
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-left-color:var(--accent);transform:translateX(4px);}
+.news-item h3{font-size:1rem;color:var(--brand-deep);}
+.news-item time{display:block;font-size:.78rem;color:#8a99ac;margin-bottom:.3rem;letter-spacing:.5px;}
+.news-item p{margin:.35rem 0 0;font-size:.9rem;color:var(--text-soft);}
+
+/* 关于 / 数据 */
+.about-grid{display:grid;gap:2rem;grid-template-columns:1fr;}
+.about-grid p{color:var(--text-soft);font-size:.95rem;}
+.numbers{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;}
+.num{
+  background:linear-gradient(160deg,#fff,var(--neutral-1));border:1px solid var(--neutral-2);
+  border-radius:12px;padding:.9rem;text-align:center;
+}
+.num b{display:block;color:var(--brand);font-size:1.5rem;}
+.num span{font-size:.8rem;color:var(--text-soft);}
+.quote{
+  margin-top:1.4rem;padding:1rem 1.2rem;border-radius:12px;background:var(--neutral-2);
+  border-left:4px solid var(--accent);font-size:.92rem;color:#26405f;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq details{
+  background:#fff;border:1px solid var(--neutral-2);border-radius:12px;padding:.2rem 1rem;box-shadow:var(--shadow-sm);
+}
+.faq summary{
+  list-style:none;cursor:pointer;padding:.85rem 0;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.95rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-size:1.05rem;transition:transform .25s;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{margin:0 0 .9rem;color:var(--text-soft);font-size:.9rem;border-top:1px dashed var(--neutral-2);padding-top:.75rem;}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(140deg,#16335a,#2f6fb0);color:#fff;border-radius:18px;
+  padding:2rem 1.4rem;text-align:center;box-shadow:var(--shadow);
+}
+.subscribe h2{font-size:1.4rem;}
+.subscribe p{color:#d6e3f5;font-size:.92rem;margin:.6rem auto 1.2rem;max-width:34em;}
+.sub-form{display:flex;flex-direction:column;gap:.6rem;max-width:420px;margin-inline:auto;}
+.sub-form input{border:none;border-radius:10px;padding:.75rem .9rem;font-size:.92rem;}
+.sub-form button{
+  border:none;border-radius:10px;padding:.75rem .9rem;font-weight:700;
+  background:var(--accent);color:var(--brand-deep);transition:.2s;
+}
+.sub-form button:hover{background:#ffb954;transform:translateY(-2px);}
+
+/* 页脚 */
+.site-footer{background:var(--brand-deep);color:#bfd0e6;padding:2.4rem 0 1.4rem;font-size:.88rem;}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer a{color:#bfd0e6;transition:color .2s;}
+.site-footer a:hover{color:#ffc869;}
+.foot-links li{margin-bottom:.4rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  text-align:center;font-size:.8rem;color:#8fa6c4;
+}
+
+/* 浮动按钮 & toast */
+.fab{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:55;display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.05rem;box-shadow:0 8px 20px rgba(18,41,74,.35);transition:transform .2s,background .2s;
+}
+.fab button:hover{background:var(--brand-2);transform:translateY(-3px);}
+.fab #toTop{opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;}
+.fab #toTop.show{opacity:1;pointer-events:auto;}
+#toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);z-index:70;
+  background:rgba(18,41,74,.95);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;white-space:nowrap;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (min-width:768px){
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .comic-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .sub-form{flex-direction:row;}
+  .sub-form input{flex:1;}
+  .foot-grid{grid-template-columns:repeat(2,1fr);}
+  .about-grid{grid-template-columns:1.3fr 1fr;align-items:start;}
+  .nav-toggle{display:none;}
+  .site-nav{display:block;width:auto;}
+  .site-nav ul{flex-direction:row;padding:0;gap:.25rem;}
+  .header-inner{flex-wrap:nowrap;}
+  .search-box{padding:0;padding-left:.6rem;border-left:1px solid rgba(255,255,255,.2);}
+  .search-box input{width:clamp(120px,16vw,190px);flex:none;}
+}
+@media (min-width:1024px){
+  .feature-grid{grid-template-columns:repeat(4,1fr);}
+  .comic-grid{grid-template-columns:repeat(3,1fr);}
+  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;}
+  section{padding:3.6rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="readbar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九妖漫画首页">
+      <span class="logo-badge">9</span>
+      <span>九妖漫画<small>JIUYAO COMICS</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#comics">漫画书架</a></li>
+        <li><a href="#updates">更新动态</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索漫画名称或题材" aria-label="搜索漫画">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">九妖漫画，把<em>好看的漫画</em>讲给每一位读者</h1>
+        <p class="lead">
+          九妖漫画是一个以原创连载与精选精选为核心的漫画阅读平台。我们围绕奇幻、热血、古风、科幻与日常治愈五条主线，
+          持续更新条漫与页漫作品，提供九妖漫画在线看的顺畅体验与清晰的官网入口导航，让追更这件事变得简单、稳定、愉快。
+        </p>
+        <div class="hero-stats">
+          <div class="stat"><b>3200+</b><span>在线漫画作品</span></div>
+          <div class="stat"><b>每日</b><span>定时更新章节</span></div>
+          <div class="stat"><b>18 类</b><span>题材分类</span></div>
+          <div class="stat"><b>4.7 分</b><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-cover">
+        <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=900&q=70"
+             alt="九妖漫画阅读界面示意图，画面展示翻页阅读与漫画分镜排布" width="900" height="600" loading="eager">
+        <figcaption>九妖漫画 · 沉浸式阅读界面示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">PLATFORM</span>
+        <h2 id="featuresTitle">为什么读者愿意长期留在九妖漫画</h2>
+        <p>我们相信，一部好漫画需要一个不打断阅读的载体。九妖漫画从加载速度、章节结构到分类检索，都围绕“少一步操作，多一页故事”来打磨。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>快速加载，流畅翻页</h3>
+          <p>九妖漫画对图片做了分级压缩与懒加载处理，即使在移动网络下翻页也能保持连贯，减少等待带来的阅读断裂感。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>清晰的章节结构</h3>
+          <p>每部作品按卷、话、番外分层整理，章节目录支持一键跳转，回头补看前情时不必反复滑动，追更节奏一目了然。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🏷️</div>
+          <h3>题材标签精准筛选</h3>
+          <p>奇幻、热血、古风、科幻、校园、治愈等十八类标签自由组合，配合九妖漫画官网入口的搜索功能，快速定位想看的内容。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🖥️</div>
+          <h3>多端一致的阅读体验</h3>
+          <p>页面采用响应式布局与弹性图片方案，手机、平板与桌面浏览器都能自适应排版，在九妖漫画在线看时视野保持一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 漫画书架 -->
+  <section id="comics" aria-labelledby="comicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">BOOKSHELF</span>
+        <h2 id="comicsTitle">九妖漫画精选书架</h2>
+        <p>以下作品按题材标签分组展示，点击标签即可筛选。喜欢某部作品可以点亮爱心，想以后再看也可以加入收藏，状态会在本页即时保存。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按题材筛选漫画">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="奇幻">奇幻</button>
+        <button class="tag-btn" data-tag="热血">热血</button>
+        <button class="tag-btn" data-tag="古风">古风</button>
+        <button class="tag-btn" data-tag="科幻">科幻</button>
+        <button class="tag-btn" data-tag="治愈">治愈</button>
+      </div>
+
+      <div class="comic-grid" id="comicGrid">
+        <article class="comic" data-tag="奇幻" data-title="妖行纪事">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+                 alt="《妖行纪事》封面插画，夜色山峦与独行少年，属于九妖漫画奇幻代表作" width="700" height="438" loading="lazy">
+            <span class="badge">奇幻 · 连载中</span>
+          </div>
+          <div class="body">
+            <h3>妖行纪事</h3>
+            <p>少年与九尾妖族订下契约，从边城一路走向山海秘境。作品以克制的叙事推进世界观，是九妖漫画奇幻线中口碑稳定的一部长篇。</p>
+            <div class="meta"><span>更新至 112 话</span><span>评分 4.8</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" data-count="2861">♡ 2861</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="comic" data-tag="热血" data-title="铁脊拳场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=700&q=70"
+                 alt="《铁脊拳场》封面插画，拳台灯光与汗水，体现热血格斗题材氛围" width="700" height="438" loading="lazy">
+            <span class="badge">热血 · 连载中</span>
+          </div>
+          <div class="body">
+            <h3>铁脊拳场</h3>
+            <p>退伍拳手回到旧城，在废弃拳场重新站上擂台。分镜节奏紧凑，动作场面以连续短镜头呈现，是九妖漫画热血分类下的人气新作。</p>
+            <div class="meta"><span>更新至 68 话</span><span>评分 4.6</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" data-count="1942">♡ 1942</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="comic" data-tag="古风" data-title="青灯问墨">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1526312426976-f4d754fa9bd6?auto=format&fit=crop&w=700&q=70"
+                 alt="《青灯问墨》封面插画，古建筑屋檐与一盏青灯，呈现东方古风韵味" width="700" height="438" loading="lazy">
+            <span class="badge">古风 · 连载中</span>
+          </div>
+          <div class="body">
+            <h3>青灯问墨</h3>
+            <p>修书人替亡者整理遗墨，却在卷宗里发现了自己的名字。作品以书画与市井为骨架，在九妖漫画古风栏目中长居推荐位。</p>
+            <div class="meta"><span>更新至 95 话</span><span>评分 4.9</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" data-count="3374">♡ 3374</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="comic" data-tag="科幻" data-title="零号轨道">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=70"
+                 alt="《零号轨道》封面插画，近地轨道空间站与地球弧线，科幻题材视觉" width="700" height="438" loading="lazy">
+            <span class="badge">科幻 · 连载中</span>
+          </div>
+          <div class="body">
+            <h3>零号轨道</h3>
+            <p>货运站失联四十七分钟后，唯一的幸存者开始怀疑自己的记忆。九妖漫画科幻线重点作品，以硬设定与悬念并行的方式展开。</p>
+            <div class="meta"><span>更新至 51 话</span><span>评分 4.7</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" data-count="1528">♡ 1528</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="comic" data-tag="治愈" data-title="慢半拍的猫咖啡馆">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?auto=format&fit=crop&w=700&q=70"
+                 alt="《慢半拍的猫咖啡馆》封面插画，午后窗边与趴在桌上的猫，治愈日常感" width="700" height="438" loading="lazy">
+            <span class="badge">治愈 · 连载中</span>
+          </div>
+          <div class="body">
+            <h3>慢半拍的猫咖啡馆</h3>
+            <p>一家只在雨天营业的咖啡馆，店主和三只猫等待客人讲完自己的故事。短篇单元结构，适合在九妖漫画上睡前阅读。</p>
+            <div class="meta"><span>更新至 140 话</span><span>评分 4.8</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" data-count="2416">♡ 2416</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="comic" data-tag="奇幻" data-title="九妖百物语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70"
+                 alt="《九妖百物语》封面插画，雾气弥漫的森林与灯笼微光" width="700" height="438" loading="lazy">
+            <span class="badge">奇幻 · 单元短篇</span>
+          </div>
+          <div class="body">
+            <h3>九妖百物语</h3>
+            <p>每话讲述一只妖怪的来历与去向，以短篇串起完整世界观。九妖漫画编辑团队推荐，适合碎片时间逐篇阅读。</p>
+            <div class="meta"><span>更新至 77 话</span><span>评分 4.7</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" data-count="1203">♡ 1203</button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip">当前筛选条件下没有找到匹配的漫画，试试其他题材标签或更换关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section id="updates" aria-labelledby="updatesTitle" style="background:var(--neutral-0);border-block:1px solid var(--neutral-2);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NEWS</span>
+        <h2 id="updatesTitle">九妖漫画近期更新与平台动态</h2>
+        <p>追更的人最在意“今天有没有更新”。我们把连载节奏、编辑说明与功能调整集中在这里，方便一次性读完。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+          <h3>《妖行纪事》进入收官卷，九妖漫画同步上线连载回顾页</h3>
+          <p>作品进入最终卷后，九妖漫画在线看页面新增了“前情回顾”入口，按卷整理关键剧情与人物关系，方便读者在追更间隙回看主线脉络。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>九妖漫画官网入口新增题材组合筛选</h3>
+          <p>本次调整把“奇幻”“古风”等标签做了组合查询支持，读者可以在同一页内连续切换条件，筛选结果会即时刷新，不需要重新加载整页。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>阅读器图片加载优化：弱网环境翻页时间缩短</h3>
+          <p>我们对漫画分镜图做了更合理的尺寸分级，首屏优先加载当前话的前三屏，后续图片按滚动位置逐步出现，九妖漫画在线看的等待感明显下降。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>新人投稿通道开启，欢迎原创作者入驻</h3>
+          <p>九妖漫画长期面向个人与小团队开放原创投稿，题材不限，只要分镜清晰、故事完整即可试投。编辑部会在收到稿件后给出具体修改建议。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>长篇与短篇分区上线，追更更有序</h3>
+          <p>平台按篇幅把作品划分为长篇连载与单元短篇两类，九妖漫画书架上的排序逻辑同步调整，读者可以按自己的阅读习惯快速挑选。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="aboutTitle">关于九妖漫画：我们如何挑选与呈现作品</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>
+            九妖漫画并不是一个追求数量堆叠的漫画站。我们更在意作品能否在开头三话里把读者留住，因此每一部上线作品都会经过选题评估、
+            分镜审读与阅读体验测试三个环节。编辑团队会与作者一起调整节奏、对白密度与画面留白，让故事在移动端的竖向滑动里依然成立。
+          </p>
+          <p>
+            在内容布局上，九妖漫画把长篇连载与单元短篇分开呈现。长篇强调世界观的延续与人物的成长弧线，适合每天固定时间追更；
+            短篇则以单话完整叙事为主，适合通勤与睡前的碎片时间。两类作品在书架里都有独立入口，读者不必在混合列表里反复寻找。
+          </p>
+          <p>
+            对于技术侧的细节，我们坚持三件事：图片按需加载、目录随时可达、筛选即点即生效。九妖漫画官网入口的搜索与标签筛选都走前端即时反馈，
+            输入名称或切换题材后页面会立刻给出结果，不会出现没有任何提示的空白等待。这些看似细小的处理，决定了读者愿不愿意把一本书读到最后一话。
+          </p>
+          <blockquote class="quote">
+            “让读者少一次犹豫，故事就多一点被读完的可能。”——九妖漫画编辑部的选题准则
+          </blockquote>
+        </div>
+        <div class="numbers" aria-label="平台数据概览">
+          <div class="num"><b>3200+</b><span>在线作品</span></div>
+          <div class="num"><b>18</b><span>题材分类</span></div>
+          <div class="num"><b>每日</b><span>定时更新</span></div>
+          <div class="num"><b>4.7</b><span>综合评分</span></div>
+          <div class="num"><b>9 年</b><span>内容积累</span></div>
+          <div class="num"><b>0 干扰</b><span>阅读弹窗</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:var(--neutral-0);border-block:1px solid var(--neutral-2);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于九妖漫画在线看的常见问题</h2>
+        <p>以下问题来自读者的高频提问，点击任意条目即可展开查看完整解答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>九妖漫画官网入口应该从哪里进入？</summary>
+          <p>你可以直接在本页顶部导航或首屏按钮进入书架区，通过题材标签或搜索框找到想看的作品。九妖漫画官网入口在各个终端保持一致，切换到手机后导航会自动折叠成菜单，点击右上角按钮即可展开。</p>
+        </details>
+        <details>
+          <summary>九妖漫画在线看需要注册账号吗？</summary>
+          <p>不必。浏览书架、查看章节与阅读当前话均无需登录。账号的作用主要是同步收藏与阅读进度，如果你习惯换设备追更，再考虑建立账号会更合适。</p>
+        </details>
+        <details>
+          <summary>作品多久更新一次，如何知道有没有新章节？</summary>
+          <p>长篇连载一般按固定周期更新，单元短篇则以整话形式不定期上线。九妖漫画会在更新动态区集中说明近期调整，作品卡片上也会标注更新到第几话，方便你快速判断是否有新内容。</p>
+        </details>
+        <details>
+          <summary>遇到章节图片加载不出来怎么办？</summary>
+          <p>先下拉刷新当前页面，再检查网络是否稳定。如果仍然无法显示，多半是图片缓存未及时更新，清除浏览器缓存后重新进入九妖漫画在线看页面通常会恢复。</p>
+        </details>
+        <details>
+          <summary>我可以向九妖漫画投稿原创作品吗？</summary>
+          <p>可以。平台长期接受个人与小团队投稿，题材不限，建议先准备好前三话分镜与人物设定，再通过页面底部的反馈入口留言说明，编辑部会安排后续沟通。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2 id="subTitle">订阅九妖漫画更新提醒</h2>
+        <p>留下邮箱，每周一我们整理一次近期上线的作品与章节更新，直接发送到你的收件箱，不发广告，可随时退订。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>九妖漫画</h4>
+        <p style="max-width:26em;">九妖漫画是一个专注原创连载与精选的在线漫画平台，提供九妖漫画在线看的稳定体验，愿你在这里找到愿意一话一话读完的故事。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul class="foot-links">
+          <li><a href="#top">首页</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#comics">漫画书架</a></li>
+          <li><a href="#updates">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul class="foot-links">
+          <li><a href="#comics" data-jump="奇幻">奇幻漫画</a></li>
+          <li><a href="#comics" data-jump="热血">热血漫画</a></li>
+          <li><a href="#comics" data-jump="古风">古风漫画</a></li>
+          <li><a href="#comics" data-jump="科幻">科幻漫画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul class="foot-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top" id="copyLink">复制本页链接</a></li>
+          <li><a href="#top" id="shareBtn">分享给朋友</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 九妖漫画 · 保留所有权利 ｜ 本站内容为虚构演示素材，仅供阅读体验展示
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button type="button" id="toTop" aria-label="回到顶部">↑</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九妖漫画",
+  "url": "https://www.jiuyaocomics.example/",
+  "description": "九妖漫画官方网站，提供奇幻、热血、古风、科幻等题材的漫画在线看与官网入口导航。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiuyaocomics.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "九妖漫画",
+    "logo": "https://www.jiuyaocomics.example/logo.svg"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    siteNav.classList.toggle('open', !open);
+  });
+  siteNav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth < 768){
+      navToggle.setAttribute('aria-expanded','false');
+      siteNav.classList.remove('open');
+    }
+  });
+
+  /* 滚动进度条 + 回到顶部 + 导航高亮 */
+  var readbar = document.getElementById('readbar');
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function onScroll(){
+    var doc = document.documentElement;
+    var h = doc.scrollHeight - window.innerHeight;
+    var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+    readbar.style.width = p + '%';
+    toTop.classList.toggle('show', window.scrollY > 420);
+
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if (sec && sec.getBoundingClientRect().top <= 120) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 标签筛选 */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var comics = Array.prototype.slice.call(document.querySelectorAll('.comic'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+
+  function applyFilter(tag, keyword){
+    var kw = (keyword || '').trim().toLowerCase();
+    var shown = 0;
+    comics.forEach(function(c){
+      var matchTag = (tag === 'all' || c.dataset.tag === tag);
+      var matchKw = !kw || c.dataset.title.toLowerCase().indexOf(kw) > -1 || c.textContent.toLowerCase().indexOf(kw) > -1;
+      var ok = matchTag && matchKw;
+      c.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  var currentTag = 'all';
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter(currentTag, searchInput.value);
+    });
+  });
+
+  function doSearch(){
+    var kw = searchInput.value.trim();
+    if (!kw){
+      toast('请输入漫画名称或题材关键词');
+      return;
+    }
+    applyFilter(currentTag, kw);
+    var visible = comics.filter(function(c){ return c.style.display !== 'none'; }).length;
+    toast(visible ? '找到 ' + visible + ' 部相关漫画' : '没有匹配结果，换关键词试试');
+    document.getElementById('comics').scrollIntoView({behavior:'smooth'});
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 页脚题材快捷跳转 */
+  document.querySelectorAll('[data-jump]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var t = a.dataset.jump;
+      searchInput.value = '';
+      tagBtns.forEach(function(b){
+        var on = b.dataset.tag === t;
+        b.classList.toggle('active', on);
+      });
+      currentTag = t;
+      applyFilter(t, '');
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，稍后可在本页继续查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 / 分享 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制到剪贴板'); },
+        function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    if (navigator.share){
+      navigator.share({title:'九妖漫画', text:'九妖漫画在线看，精选奇幻热血古风科幻作品', url:window.location.href})
+        .then(function(){ toast('已调起分享面板'); })
+        .catch(function(){ toast('分享已取消'); });
+    } else {
+      toast('可复制本页链接后分享给朋友');
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if (!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      toast('请输入正确的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    toast('订阅成功，更新提醒将发送至 ' + v);
+    subEmail.value = '';
+  });
+})();
+</script>
+</body>
+</html>
